@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://macho-gartenpflege.de/sitemap.xml
